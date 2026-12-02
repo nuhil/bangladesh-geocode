@@ -1,0 +1,19 @@
+{
+    "name": "nuhil/bangladesh-geocode",
+    "description": "Division, district, upazila, union, city corporation and postcode data for Bangladesh (English and Bangla names, BBS codes, coordinates) as SQL, CSV, JSON, PHP and XML.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["bangladesh", "geocode", "division", "district", "upazila", "union", "postcode", "bbs"],
+    "homepage": "https://github.com/nuhil/bangladesh-geocode",
+    "support": {
+        "issues": "https://github.com/nuhil/bangladesh-geocode/issues",
+        "source": "https://github.com/nuhil/bangladesh-geocode"
+    },
+    "authors": [
+        {
+            "name": "Nuhil Mehdy",
+            "homepage": "https://github.com/nuhil"
+        }
+    ],
+    "require": {}
+}
