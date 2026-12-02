@@ -56,6 +56,20 @@ Each table has its own folder (for example `unions/`) containing:
 
 **GeoJSON** district boundaries are available in [`geojson/districts.geojson`](geojson/districts.geojson).
 
+### Install with Composer
+
+```bash
+composer require nuhil/bangladesh-geocode
+```
+
+The files are installed under `vendor/nuhil/bangladesh-geocode/`, for example:
+
+```php
+require 'vendor/nuhil/bangladesh-geocode/unions/unions.php'; // defines $unions
+
+$upazilas = json_decode(file_get_contents('vendor/nuhil/bangladesh-geocode/upazilas/upazilas.json'), true);
+```
+
 ## Data sources
 
 | Source | Used for | Licence |
