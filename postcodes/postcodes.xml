@@ -9557,8 +9557,8 @@
             <column name="district_id">10</column>
             <column name="upazila_id">89</column>
             <column name="city_corporation_id" />
-            <column name="thana">Diginala</column>
-            <column name="post_office">Diginala</column>
+            <column name="thana">Dighinala</column>
+            <column name="post_office">Dighinala</column>
             <column name="postcode">4420</column>
             <column name="lat">23.0222</column>
             <column name="lon">91.9808</column>
