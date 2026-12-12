@@ -6069,7 +6069,7 @@ INSERT INTO `postcodes` (`id`, `division_id`, `district_id`, `upazila_id`, `city
 (731, 1, 8, 75, NULL, 'Lohagara', 'Chunti', '4398', '22.058', '92.0091', 'thana_name'),
 (732, 1, 10, 88, NULL, 'Khagrachari Sadar', 'Khagrachari Sadar', '4400', '23.0222', '91.9808', 'thana_name'),
 (733, 1, 10, 90, NULL, 'Panchhari', 'Panchhari', '4410', '23.0222', '91.9808', 'thana_name'),
-(734, 1, 10, 89, NULL, 'Diginala', 'Diginala', '4420', '23.0222', '91.9808', 'thana_name'),
+(734, 1, 10, 89, NULL, 'Dighinala', 'Dighinala', '4420', '23.0222', '91.9808', 'thana_name'),
 (735, 1, 10, 92, NULL, 'Mahalchhari', 'Mahalchhari', '4430', '22.9352', '92.0486', 'thana_name'),
 (736, 1, 10, 96, NULL, 'Ramghar Head Office', 'Ramghar Head Office', '4440', '23.0222', '91.9808', 'coordinates'),
 (737, 1, 10, 95, NULL, 'Matiranga', 'Matiranga', '4450', '23.1219', '91.8767', 'thana_name'),
