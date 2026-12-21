@@ -9,3 +9,8 @@ database/* text eol=lf
 pipeline/** text eol=lf
 *.xlsx binary
 *.zip binary
+
+# Left out of release downloads (Composer, GitHub zip): the data and GeoJSON stay in
+/.github export-ignore
+/img export-ignore
+/pipeline export-ignore
