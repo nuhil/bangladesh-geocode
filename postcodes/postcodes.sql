@@ -817,7 +817,7 @@ INSERT INTO `postcodes` (`id`, `division_id`, `district_id`, `upazila_id`, `city
 (781, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Thakurgaon Sadar', '5100', '25.9152', '88.1013', 'thana_name'),
 (782, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Thakurgaon Road', '5101', '25.9152', '88.1013', 'thana_name'),
 (783, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Shibganj', '5102', '25.9152', '88.1013', 'thana_name'),
-(784, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Ruhia', '5103', '25.9152', '88.1013', 'thana_name'),
+(784, 7, 58, 496, NULL, 'Thakurgaon Sadar', 'Ruhia', '5103', '25.9152', '88.1013', 'manual'),
 (785, 7, 58, 436, NULL, 'Pirganj', 'Pirganj', '5110', '25.8559', '88.3594', 'thana_name'),
 (786, 7, 58, 437, NULL, 'Rani Sankail', 'Rani Sankail', '5120', '25.9801', '88.2645', 'thana_name'),
 (787, 7, 58, 437, NULL, 'Rani Sankail', 'Nekmarad', '5121', '25.9801', '88.2645', 'thana_name'),

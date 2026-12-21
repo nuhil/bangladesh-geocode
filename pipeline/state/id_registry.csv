@@ -1,5 +1,8 @@
 table,key,id
 upazilas,BD60360087,495
+upazilas,manual:58:Ruhia,496
+upazilas,manual:58:Bhulli,497
+unions,manual:496:Senua,4541
 city_corporations,BD10065000,1
 city_corporations,BD20151600,2
 city_corporations,BD20195000,3

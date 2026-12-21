@@ -39821,7 +39821,7 @@
         </table>
         <table name="unions">
             <column name="id">3981</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">496</column>
             <column name="name">Ruhea</column>
             <column name="bn_name">রুহিয়া</column>
             <column name="url">ruheaup.thakurgaon.gov.bd</column>
@@ -39831,7 +39831,7 @@
         </table>
         <table name="unions">
             <column name="id">3982</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">496</column>
             <column name="name">Akhanagar</column>
             <column name="bn_name">আখানগর</column>
             <column name="url">akhanagarup.thakurgaon.gov.bd</column>
@@ -39851,7 +39851,7 @@
         </table>
         <table name="unions">
             <column name="id">3984</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">497</column>
             <column name="name">Baragaon</column>
             <column name="bn_name">বড়গাঁও</column>
             <column name="url">baragaonup.thakurgaon.gov.bd</column>
@@ -39861,7 +39861,7 @@
         </table>
         <table name="unions">
             <column name="id">3985</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">497</column>
             <column name="name">Balia</column>
             <column name="bn_name">বালিয়া</column>
             <column name="url">baliaup.thakurgaon.gov.bd</column>
@@ -39871,7 +39871,7 @@
         </table>
         <table name="unions">
             <column name="id">3986</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">497</column>
             <column name="name">Auliapur</column>
             <column name="bn_name">আউলিয়াপুর</column>
             <column name="url">auliapurup.thakurgaon.gov.bd</column>
@@ -39951,7 +39951,7 @@
         </table>
         <table name="unions">
             <column name="id">3994</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">496</column>
             <column name="name">Rajagaon</column>
             <column name="bn_name">রাজাগাঁও</column>
             <column name="url">rajagaonup.thakurgaon.gov.bd</column>
@@ -39961,7 +39961,7 @@
         </table>
         <table name="unions">
             <column name="id">3995</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">497</column>
             <column name="name">Debipur</column>
             <column name="bn_name">দেবীপুর</column>
             <column name="url">debipurup.thakurgaon.gov.bd</column>
@@ -39991,7 +39991,7 @@
         </table>
         <table name="unions">
             <column name="id">3998</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">497</column>
             <column name="name">Sukhanpukhari</column>
             <column name="bn_name">শুখানপুকুরী</column>
             <column name="url">sukhanpukhariup.thakurgaon.gov.bd</column>
@@ -40011,7 +40011,7 @@
         </table>
         <table name="unions">
             <column name="id">4000</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">496</column>
             <column name="name">Ruhia Pashchim</column>
             <column name="bn_name">রুহিয়া পশ্চিম</column>
             <column name="url">ruhiapashchimup.thakurgaon.gov.bd</column>
@@ -40021,7 +40021,7 @@
         </table>
         <table name="unions">
             <column name="id">4001</column>
-            <column name="upazilla_id">435</column>
+            <column name="upazilla_id">496</column>
             <column name="name">Dholarhat</column>
             <column name="bn_name">ঢোলারহাট</column>
             <column name="url">dholarhatup.thakurgaon.gov.bd</column>
@@ -45418,6 +45418,16 @@
             <column name="bbs_code">BD45727439</column>
             <column name="lat">24.981069</column>
             <column name="lon">90.745911</column>
+        </table>
+        <table name="unions">
+            <column name="id">4541</column>
+            <column name="upazilla_id">496</column>
+            <column name="name">Senua</column>
+            <column name="bn_name">সেনুয়া</column>
+            <column name="url"></column>
+            <column name="bbs_code" />
+            <column name="lat" />
+            <column name="lon" />
         </table>
     </database>
 </pma_xml_export>

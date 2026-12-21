@@ -4969,5 +4969,25 @@
             <column name="lat">24.274977</column>
             <column name="lon">91.406819</column>
         </table>
+        <table name="upazilas">
+            <column name="id">496</column>
+            <column name="district_id">58</column>
+            <column name="name">Ruhia</column>
+            <column name="bn_name">রূহিয়া</column>
+            <column name="url"></column>
+            <column name="bbs_code" />
+            <column name="lat">26.167461</column>
+            <column name="lon">88.39462</column>
+        </table>
+        <table name="upazilas">
+            <column name="id">497</column>
+            <column name="district_id">58</column>
+            <column name="name">Bhulli</column>
+            <column name="bn_name">ভূল্লী</column>
+            <column name="url"></column>
+            <column name="bbs_code" />
+            <column name="lat">26.1385</column>
+            <column name="lon">88.487216</column>
+        </table>
     </database>
 </pma_xml_export>

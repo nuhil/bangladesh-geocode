@@ -1,1 +1,4 @@
 table,parent_key,name,bn_name,url,lat,lon,note
+upazilas,BD5594,Ruhia,রূহিয়া,,26.167461,88.39462,"new upazila split from Thakurgaon Sadar (NICAR approval May 7, 2026; gazette May 2026); coords = Ruhia union point"
+upazilas,BD5594,Bhulli,ভূল্লী,,26.1385,88.487216,"new upazila split from Thakurgaon Sadar (NICAR approval May 7, 2026; gazette May 2026); coords = Baragaon union point"
+unions,496,Senua,সেনুয়া,,,,"union of new Ruhia upazila; BBS Census 2022 geo-code 55 94 94 727; not in the HDX union layer"
