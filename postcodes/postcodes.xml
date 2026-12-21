@@ -10205,14 +10205,14 @@
             <column name="id">784</column>
             <column name="division_id">7</column>
             <column name="district_id">58</column>
-            <column name="upazila_id">435</column>
+            <column name="upazila_id">496</column>
             <column name="city_corporation_id" />
             <column name="thana">Thakurgaon Sadar</column>
             <column name="post_office">Ruhia</column>
             <column name="postcode">5103</column>
             <column name="lat">25.9152</column>
             <column name="lon">88.1013</column>
-            <column name="link_method">thana_name</column>
+            <column name="link_method">manual</column>
         </table>
         <table name="postcodes">
             <column name="id">785</column>

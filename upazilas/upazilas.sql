@@ -523,7 +523,9 @@ INSERT INTO `upazilas` (`id`, `district_id`, `name`, `bn_name`, `url`, `bbs_code
 (492, 9, 'Eidgaon', 'ঈদগাঁও', 'null', 'BD20220032', '21.555821', '92.059158'),
 (493, 39, 'Madhyanagar', 'মধ্যনগর', 'null', 'BD60900063', '25.090202', '91.013266'),
 (494, 50, 'Dasar', 'ডাসার', 'null', 'BD30540018', '23.092038', '90.160684'),
-(495, 38, 'Shayestaganj', 'শায়েস্তাগঞ্জ', '', 'BD60360087', '24.274977', '91.406819');
+(495, 38, 'Shayestaganj', 'শায়েস্তাগঞ্জ', '', 'BD60360087', '24.274977', '91.406819'),
+(496, 58, 'Ruhia', 'রূহিয়া', '', NULL, '26.167461', '88.39462'),
+(497, 58, 'Bhulli', 'ভূল্লী', '', NULL, '26.1385', '88.487216');
 
 --
 -- Indexes for table `upazilas`
@@ -534,7 +536,7 @@ ALTER TABLE `upazilas`
   ADD KEY `bbs_code` (`bbs_code`);
 
 ALTER TABLE `upazilas`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=496;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=498;
 
 --
 -- Constraints for table `upazilas`

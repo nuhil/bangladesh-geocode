@@ -499,5 +499,7 @@ $upazilas = array(
   array('id' => '492','district_id' => '9','name' => 'Eidgaon','bn_name' => 'ঈদগাঁও','url' => 'null','bbs_code' => 'BD20220032','lat' => '21.555821','lon' => '92.059158'),
   array('id' => '493','district_id' => '39','name' => 'Madhyanagar','bn_name' => 'মধ্যনগর','url' => 'null','bbs_code' => 'BD60900063','lat' => '25.090202','lon' => '91.013266'),
   array('id' => '494','district_id' => '50','name' => 'Dasar','bn_name' => 'ডাসার','url' => 'null','bbs_code' => 'BD30540018','lat' => '23.092038','lon' => '90.160684'),
-  array('id' => '495','district_id' => '38','name' => 'Shayestaganj','bn_name' => 'শায়েস্তাগঞ্জ','url' => '','bbs_code' => 'BD60360087','lat' => '24.274977','lon' => '91.406819')
+  array('id' => '495','district_id' => '38','name' => 'Shayestaganj','bn_name' => 'শায়েস্তাগঞ্জ','url' => '','bbs_code' => 'BD60360087','lat' => '24.274977','lon' => '91.406819'),
+  array('id' => '496','district_id' => '58','name' => 'Ruhia','bn_name' => 'রূহিয়া','url' => '','bbs_code' => NULL,'lat' => '26.167461','lon' => '88.39462'),
+  array('id' => '497','district_id' => '58','name' => 'Bhulli','bn_name' => 'ভূল্লী','url' => '','bbs_code' => NULL,'lat' => '26.1385','lon' => '88.487216')
 );

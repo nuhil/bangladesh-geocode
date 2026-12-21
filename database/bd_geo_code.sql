@@ -659,7 +659,9 @@ INSERT INTO `upazilas` (`id`, `district_id`, `name`, `bn_name`, `url`, `bbs_code
 (492, 9, 'Eidgaon', 'ঈদগাঁও', 'null', 'BD20220032', '21.555821', '92.059158'),
 (493, 39, 'Madhyanagar', 'মধ্যনগর', 'null', 'BD60900063', '25.090202', '91.013266'),
 (494, 50, 'Dasar', 'ডাসার', 'null', 'BD30540018', '23.092038', '90.160684'),
-(495, 38, 'Shayestaganj', 'শায়েস্তাগঞ্জ', '', 'BD60360087', '24.274977', '91.406819');
+(495, 38, 'Shayestaganj', 'শায়েস্তাগঞ্জ', '', 'BD60360087', '24.274977', '91.406819'),
+(496, 58, 'Ruhia', 'রূহিয়া', '', NULL, '26.167461', '88.39462'),
+(497, 58, 'Bhulli', 'ভূল্লী', '', NULL, '26.1385', '88.487216');
 
 --
 -- Indexes for table `upazilas`
@@ -670,7 +672,7 @@ ALTER TABLE `upazilas`
   ADD KEY `bbs_code` (`bbs_code`);
 
 ALTER TABLE `upazilas`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=496;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=498;
 
 --
 -- Table structure for table `unions`
@@ -4687,12 +4689,12 @@ INSERT INTO `unions` (`id`, `upazilla_id`, `name`, `bn_name`, `url`, `bbs_code`,
 (3978, 434, 'Phulchari', 'ফুলছড়ি', 'phulchariup.gaibandha.gov.bd', 'BD55322135', '25.15522', '89.631023'),
 (3979, 434, 'Erendabari', 'এরেন্ডাবাড়ী', 'erendabariup.gaibandha.gov.bd', 'BD55322111', '25.307745', '89.714215'),
 (3980, 434, 'Fazlupur', 'ফজলুপুর', 'fazlupurup.gaibandha.gov.bd', 'BD55322123', '25.260555', '89.660515'),
-(3981, 435, 'Ruhea', 'রুহিয়া', 'ruheaup.thakurgaon.gov.bd', 'BD55949484', '26.167461', '88.39462'),
-(3982, 435, 'Akhanagar', 'আখানগর', 'akhanagarup.thakurgaon.gov.bd', 'BD55949413', '26.127355', '88.38511'),
+(3981, 496, 'Ruhea', 'রুহিয়া', 'ruheaup.thakurgaon.gov.bd', 'BD55949484', '26.167461', '88.39462'),
+(3982, 496, 'Akhanagar', 'আখানগর', 'akhanagarup.thakurgaon.gov.bd', 'BD55949413', '26.127355', '88.38511'),
 (3983, 435, 'Ahcha', 'আকচা', 'ahchaup.thakurgaon.gov.bd', 'BD55949414', '26.083166', '88.433967'),
-(3984, 435, 'Baragaon', 'বড়গাঁও', 'baragaonup.thakurgaon.gov.bd', 'BD55949426', '26.1385', '88.487216'),
-(3985, 435, 'Balia', 'বালিয়া', 'baliaup.thakurgaon.gov.bd', 'BD55949421', '26.122936', '88.570901'),
-(3986, 435, 'Auliapur', 'আউলিয়াপুর', 'auliapurup.thakurgaon.gov.bd', 'BD55949415', '26.090626', '88.516718'),
+(3984, 497, 'Baragaon', 'বড়গাঁও', 'baragaonup.thakurgaon.gov.bd', 'BD55949426', '26.1385', '88.487216'),
+(3985, 497, 'Balia', 'বালিয়া', 'baliaup.thakurgaon.gov.bd', 'BD55949421', '26.122936', '88.570901'),
+(3986, 497, 'Auliapur', 'আউলিয়াপুর', 'auliapurup.thakurgaon.gov.bd', 'BD55949415', '26.090626', '88.516718'),
 (3987, 435, 'Chilarang', 'চিলারং', 'chilarangup.thakurgaon.gov.bd', 'BD55949431', '26.077344', '88.376096'),
 (3988, 435, 'Rahimanpur', 'রহিমানপুর', 'rahimanpurup.thakurgaon.gov.bd', 'BD55949468', '26.037762', '88.385978'),
 (3989, 435, 'Roypur', 'রায়পুর', 'roypurup.thakurgaon.gov.bd', 'BD55949473', '26.038753', '88.330891'),
@@ -4700,16 +4702,16 @@ INSERT INTO `unions` (`id`, `upazilla_id`, `name`, `bn_name`, `url`, `bbs_code`,
 (3991, 435, 'Mohammadpur', 'মোহাম্মদপুর', 'mohammadpurup.thakurgaon.gov.bd', 'BD55949458', '25.997451', '88.435174'),
 (3992, 435, 'Salandar', 'সালন্দর', 'salandarup.thakurgaon.gov.bd', 'BD55949489', '26.057662', '88.500122'),
 (3993, 435, 'Gareya', 'গড়েয়া', 'gareyaup.thakurgaon.gov.bd', 'BD55949442', '26.048891', '88.57115'),
-(3994, 435, 'Rajagaon', 'রাজাগাঁও', 'rajagaonup.thakurgaon.gov.bd', 'BD55949479', '26.158853', '88.445344'),
-(3995, 435, 'Debipur', 'দেবীপুর', 'debipurup.thakurgaon.gov.bd', 'BD55949436', '26.168009', '88.522297'),
+(3994, 496, 'Rajagaon', 'রাজাগাঁও', 'rajagaonup.thakurgaon.gov.bd', 'BD55949479', '26.158853', '88.445344'),
+(3995, 497, 'Debipur', 'দেবীপুর', 'debipurup.thakurgaon.gov.bd', 'BD55949436', '26.168009', '88.522297'),
 (3996, 435, 'Nargun', 'নারগুন', 'nargunup.thakurgaon.gov.bd', 'BD55949463', '25.998046', '88.475472'),
 (3997, 435, 'Jagannathpur', 'জগন্নাথপুর', 'jagannathpurup.thakurgaon.gov.bd', 'BD55949447', '25.993575', '88.517539'),
-(3998, 435, 'Sukhanpukhari', 'শুখানপুকুরী', 'sukhanpukhariup.thakurgaon.gov.bd', 'BD55949494', '26.095685', '88.603736'),
+(3998, 497, 'Sukhanpukhari', 'শুখানপুকুরী', 'sukhanpukhariup.thakurgaon.gov.bd', 'BD55949494', '26.095685', '88.603736'),
 (3999, 435, 'Begunbari', 'বেগুনবাড়ী', 'begunbariup.thakurgaon.gov.bd', 'BD55949417', '25.938342', '88.473287'),
-(4000, 435, 'Ruhia Pashchim', 'রুহিয়া পশ্চিম', 'ruhiapashchimup.thakurgaon.gov.bd', NULL, NULL, NULL);
+(4000, 496, 'Ruhia Pashchim', 'রুহিয়া পশ্চিম', 'ruhiapashchimup.thakurgaon.gov.bd', NULL, NULL, NULL);
 
 INSERT INTO `unions` (`id`, `upazilla_id`, `name`, `bn_name`, `url`, `bbs_code`, `lat`, `lon`) VALUES
-(4001, 435, 'Dholarhat', 'ঢোলারহাট', 'dholarhatup.thakurgaon.gov.bd', NULL, NULL, NULL),
+(4001, 496, 'Dholarhat', 'ঢোলারহাট', 'dholarhatup.thakurgaon.gov.bd', NULL, NULL, NULL),
 (4002, 436, 'Bhomradaha', 'ভোমরাদহ', 'bhomradahaup.thakurgaon.gov.bd', 'BD55948225', '25.927458', '88.345979'),
 (4003, 436, 'Kosharaniganj', 'কোষারাণীগঞ্জ', 'kosharaniganjup.thakurgaon.gov.bd', 'BD55948269', '25.89504', '88.393622'),
 (4004, 436, 'Khangaon', 'খনগাঁও', 'khangaonup.thakurgaon.gov.bd', 'BD55948260', '25.945188', '88.398655'),
@@ -5250,7 +5252,8 @@ INSERT INTO `unions` (`id`, `upazilla_id`, `name`, `bn_name`, `url`, `bbs_code`,
 (4537, 491, 'Mougati', 'মৌগাতি', 'mougatiup.netrokona.gov.bd', 'BD45727463', '24.934942', '90.706516'),
 (4538, 491, 'Rouha', 'রৌহা', 'rouhaup.netrokona.gov.bd', NULL, NULL, NULL),
 (4539, 491, 'Medni', 'মেদনী', 'medniup.netrokona.gov.bd', 'BD45727455', '24.926879', '90.749851'),
-(4540, 491, 'Kaliara Babragati', 'কালিয়ারা গাবরাগাতি', 'kaliaragabragatiup.netrokona.gov.bd', 'BD45727439', '24.981069', '90.745911');
+(4540, 491, 'Kaliara Babragati', 'কালিয়ারা গাবরাগাতি', 'kaliaragabragatiup.netrokona.gov.bd', 'BD45727439', '24.981069', '90.745911'),
+(4541, 496, 'Senua', 'সেনুয়া', '', NULL, NULL, NULL);
 
 --
 -- Indexes for table `unions`
@@ -5261,7 +5264,7 @@ ALTER TABLE `unions`
   ADD KEY `bbs_code` (`bbs_code`);
 
 ALTER TABLE `unions`
-  MODIFY `id` int(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4541;
+  MODIFY `id` int(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4542;
 
 --
 -- Table structure for table `city_corporations`
@@ -6119,7 +6122,7 @@ INSERT INTO `postcodes` (`id`, `division_id`, `district_id`, `upazila_id`, `city
 (781, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Thakurgaon Sadar', '5100', '25.9152', '88.1013', 'thana_name'),
 (782, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Thakurgaon Road', '5101', '25.9152', '88.1013', 'thana_name'),
 (783, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Shibganj', '5102', '25.9152', '88.1013', 'thana_name'),
-(784, 7, 58, 435, NULL, 'Thakurgaon Sadar', 'Ruhia', '5103', '25.9152', '88.1013', 'thana_name'),
+(784, 7, 58, 496, NULL, 'Thakurgaon Sadar', 'Ruhia', '5103', '25.9152', '88.1013', 'manual'),
 (785, 7, 58, 436, NULL, 'Pirganj', 'Pirganj', '5110', '25.8559', '88.3594', 'thana_name'),
 (786, 7, 58, 437, NULL, 'Rani Sankail', 'Rani Sankail', '5120', '25.9801', '88.2645', 'thana_name'),
 (787, 7, 58, 437, NULL, 'Rani Sankail', 'Nekmarad', '5121', '25.9801', '88.2645', 'thana_name'),

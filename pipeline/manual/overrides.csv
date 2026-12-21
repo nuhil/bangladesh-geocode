@@ -3,3 +3,15 @@ upazilas,BD20190067,bn_name,কুমিল্লা আদর্শ সদর,o
 upazilas,BD10790090,bn_name,ইন্দুরকানী,renamed from Zianagar (জিয়ানগর)
 upazilas,BD60900087,bn_name,শান্তিগঞ্জ,renamed from Dakshin Sunamganj (দক্ষিণ সুনামগঞ্জ)
 upazilas,BD60360087,bn_name,শায়েস্তাগঞ্জ,new upazila not present in legacy data
+unions,BD55949484,upazilla_id,496,Ruhea moved to new Ruhia upazila (2026)
+unions,BD55949413,upazilla_id,496,Akhanagar moved to new Ruhia upazila (2026)
+unions,BD55949479,upazilla_id,496,Rajagaon moved to new Ruhia upazila (2026)
+unions,id:4001,upazilla_id,496,Dholarhat moved to new Ruhia upazila (2026)
+unions,id:4000,upazilla_id,496,Ruhia Pashchim moved to new Ruhia upazila (2026)
+unions,BD55949426,upazilla_id,497,Baragaon moved to new Bhulli upazila (2026)
+unions,BD55949421,upazilla_id,497,Balia moved to new Bhulli upazila (2026)
+unions,BD55949415,upazilla_id,497,Auliapur moved to new Bhulli upazila (2026)
+unions,BD55949436,upazilla_id,497,Debipur moved to new Bhulli upazila (2026)
+unions,BD55949494,upazilla_id,497,Sukhanpukhari moved to new Bhulli upazila (2026)
+postcodes,id:784,upazila_id,496,Ruhia post office (5103) moved to new Ruhia upazila (2026)
+postcodes,id:784,link_method,manual,upazila set by hand in overrides.csv
