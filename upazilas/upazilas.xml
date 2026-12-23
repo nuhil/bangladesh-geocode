@@ -334,7 +334,7 @@
             <column name="district_id">3</column>
             <column name="name">Bijoynagar</column>
             <column name="bn_name">বিজয়নগর</column>
-            <column name="url">bijoynagar.brahmanbaria.gov.bd    </column>
+            <column name="url">bijoynagar.brahmanbaria.gov.bd</column>
             <column name="bbs_code">BD20120007</column>
             <column name="lat">23.99153</column>
             <column name="lon">91.227368</column>
@@ -553,7 +553,7 @@
             <column name="id">54</column>
             <column name="district_id">6</column>
             <column name="name">Shahrasti</column>
-            <column name="bn_name">শাহরাস্তি	</column>
+            <column name="bn_name">শাহরাস্তি</column>
             <column name="url">shahrasti.chandpur.gov.bd</column>
             <column name="bbs_code">BD20130095</column>
             <column name="lat">23.205879</column>

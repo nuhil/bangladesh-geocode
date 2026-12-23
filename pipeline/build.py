@@ -111,7 +111,9 @@ class IdRegistry:
 
 
 def load_legacy(table):
-    return [dict(zip(LEGACY_COLS[table], r)) for r in read_csv(LEGACY_DIR / f"{table}.csv", header=False)]
+    # some hand-collected values carry stray spaces or tabs
+    return [dict(zip(LEGACY_COLS[table], map(str.strip, r)))
+            for r in read_csv(LEGACY_DIR / f"{table}.csv", header=False)]
 
 
 def src(name):
