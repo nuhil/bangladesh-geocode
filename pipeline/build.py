@@ -446,6 +446,8 @@ def validate(tables) -> list:
     for t, rows in tables.items():
         if len(ids[t]) != len(rows):
             errors.append(f"{t}: duplicate ids")
+        errors += [f"{t}.{r['id']}: {col} has leading or trailing whitespace"
+                   for r in rows for col, v in r.items() if isinstance(v, str) and v != v.strip()]
         for col, ref, _ in FOREIGN_KEYS.get(t, []):
             for r in rows:
                 if r.get(col) not in (None, "") and r[col] not in ids[ref]:
