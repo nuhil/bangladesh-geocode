@@ -495,7 +495,7 @@ INSERT INTO `upazilas` (`id`, `district_id`, `name`, `bn_name`, `url`, `bbs_code
 (464, 62, 'Bhaluka', 'ভালুকা', 'bhaluka.mymensingh.gov.bd', 'BD45610013', '24.381617', '90.353902'),
 (465, 62, 'Muktagachha', 'মুক্তাগাছা', 'muktagacha.mymensingh.gov.bd', 'BD45610065', '24.744266', '90.205544'),
 (466, 62, 'Mymensingh Sadar', 'ময়মনসিংহ সদর', 'mymensinghsadar.mymensingh.gov.bd', 'BD45610052', '24.846137', '90.264154'),
-(467, 62, 'Dhobaura', 'ধোবাউড়া', 'dhobaura.mymensingh.gov.bd', 'BD45610016', '25.101224', '90.52558'),
+(467, 62, 'Dhobaura', 'ধোবাউড়া', 'dhobaura.mymensingh.gov.bd', 'BD45610016', '25.101224', '90.52558'),
 (468, 62, 'Fulpur', 'ফুলপুর', 'phulpur.mymensingh.gov.bd', 'BD45610081', '24.952939', '90.352944'),
 (469, 62, 'Haluaghat', 'হালুয়াঘাট', 'haluaghat.mymensingh.gov.bd', 'BD45610024', '25.084136', '90.352083'),
 (470, 62, 'Gouripur', 'গৌরীপুর', 'gouripur.mymensingh.gov.bd', 'BD45610023', '24.756539', '90.586149'),

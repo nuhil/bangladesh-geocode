@@ -438,6 +438,15 @@ def apply_overrides(tables, rep):
     rep.add(f"- manual overrides applied: {n}")
 
 
+def normalise_bn_names(tables):
+    """Some hand-collected names type ো and ৌ as two signs, so searches miss them."""
+    for rows in tables.values():
+        for r in rows:
+            if r.get("bn_name"):
+                r["bn_name"] = (r["bn_name"].replace("\u09c7\u09be", "\u09cb")
+                                .replace("\u09c7\u09d7", "\u09cc"))
+
+
 def validate(tables) -> list:
     errors = []
     ids = {t: {r["id"] for r in rows} for t, rows in tables.items()}
@@ -607,6 +616,7 @@ def main() -> int:
                                           tables["city_corporations"])
     apply_manual_additions(tables, reg, rep)
     apply_overrides(tables, rep)
+    normalise_bn_names(tables)
     for t in tables:
         tables[t].sort(key=lambda r: int(r["id"]))
 
