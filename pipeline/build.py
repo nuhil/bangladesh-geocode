@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import collections
 import json
+import re
 import sys
 
 from common import (LEGACY_DIR, MANUAL_DIR, REPO_DIR, REPORTS_DIR, SOURCES_DIR, STATE_DIR,
@@ -462,6 +463,8 @@ def validate(tables) -> list:
                 for r in rows:
                     if r.get(col) is None:
                         errors.append(f"{t}.{r['id']}: {col} is null")
+    errors += [f"{t}.{r['id']}: bn_name has a split vowel sign" for t, rows in tables.items()
+               for r in rows if re.search("\u09c7[\u09be\u09d7]", r.get("bn_name") or "")]
     return errors
 
 
