@@ -2594,7 +2594,7 @@
             <column name="upazilla_id">26</column>
             <column name="name">Bhalakut</column>
             <column name="bn_name">ভলাকুট</column>
-            <column name="url">bhalakutup.brahmanbaria.gov.bd </column>
+            <column name="url">bhalakutup.brahmanbaria.gov.bd</column>
             <column name="bbs_code">BD20129017</column>
             <column name="lat">24.199805</column>
             <column name="lon">91.124655</column>
@@ -13503,7 +13503,7 @@
             <column name="id">1349</column>
             <column name="upazilla_id">152</column>
             <column name="name">Tulshiganga</column>
-            <column name="bn_name"> তুলশীগংগা</column>
+            <column name="bn_name">তুলশীগংগা</column>
             <column name="url">tulshigangaup.joypurhat.gov.bd</column>
             <column name="bbs_code" />
             <column name="lat" />
@@ -21394,7 +21394,7 @@
             <column name="upazilla_id">235</column>
             <column name="name">Badarpur</column>
             <column name="bn_name">বদরপুর</column>
-            <column name="url">badarpurup.patuakhali.gov.bd </column>
+            <column name="url">badarpurup.patuakhali.gov.bd</column>
             <column name="bbs_code">BD10789511</column>
             <column name="lat">22.406148</column>
             <column name="lon">90.319716</column>
@@ -21404,7 +21404,7 @@
             <column name="upazilla_id">235</column>
             <column name="name">Itbaria</column>
             <column name="bn_name">ইটবাড়ীয়া</column>
-            <column name="url">itbariaup.patuakhali.gov.bd </column>
+            <column name="url">itbariaup.patuakhali.gov.bd</column>
             <column name="bbs_code">BD10789520</column>
             <column name="lat">22.387205</column>
             <column name="lon">90.280923</column>
@@ -21414,7 +21414,7 @@
             <column name="upazilla_id">235</column>
             <column name="name">Marichbunia</column>
             <column name="bn_name">মরিচবুনিয়া</column>
-            <column name="url">marichbuniaup.patuakhali.gov.bd </column>
+            <column name="url">marichbuniaup.patuakhali.gov.bd</column>
             <column name="bbs_code">BD10789574</column>
             <column name="lat">22.272572</column>
             <column name="lon">90.299314</column>
@@ -23383,7 +23383,7 @@
             <column name="id">2337</column>
             <column name="upazilla_id">259</column>
             <column name="name">Vhelumia</column>
-            <column name="bn_name"> ভেলুমিয়া</column>
+            <column name="bn_name">ভেলুমিয়া</column>
             <column name="url">vhelumiaup.bhola.gov.bd</column>
             <column name="bbs_code">BD10091894</column>
             <column name="lat">22.600915</column>
@@ -23873,7 +23873,7 @@
             <column name="id">2386</column>
             <column name="upazilla_id">265</column>
             <column name="name">Kalma</column>
-            <column name="bn_name"> কালমা</column>
+            <column name="bn_name">কালমা</column>
             <column name="url">kalmaup.bhola.gov.bd</column>
             <column name="bbs_code">BD10095447</column>
             <column name="lat">22.380825</column>
@@ -29643,7 +29643,7 @@
             <column name="id">2963</column>
             <column name="upazilla_id">329</column>
             <column name="name">Kolagathia</column>
-            <column name="bn_name"> কলাগাছিয়া</column>
+            <column name="bn_name">কলাগাছিয়া</column>
             <column name="url">kolagathiaup.narayanganj.gov.bd</column>
             <column name="bbs_code">BD30670647</column>
             <column name="lat">23.587472</column>
@@ -30984,7 +30984,7 @@
             <column name="upazilla_id">345</column>
             <column name="name">Chawganga</column>
             <column name="bn_name">চৌগাংগা</column>
-            <column name="url">chawgangaup.kishoreganj.gov.bd      </column>
+            <column name="url">chawgangaup.kishoreganj.gov.bd</column>
             <column name="bbs_code">BD30483326</column>
             <column name="lat">24.511844</column>
             <column name="lon">90.960182</column>
