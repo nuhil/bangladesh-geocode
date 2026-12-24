@@ -471,7 +471,7 @@ $upazilas = array(
   array('id' => '464','district_id' => '62','name' => 'Bhaluka','bn_name' => 'ভালুকা','url' => 'bhaluka.mymensingh.gov.bd','bbs_code' => 'BD45610013','lat' => '24.381617','lon' => '90.353902'),
   array('id' => '465','district_id' => '62','name' => 'Muktagachha','bn_name' => 'মুক্তাগাছা','url' => 'muktagacha.mymensingh.gov.bd','bbs_code' => 'BD45610065','lat' => '24.744266','lon' => '90.205544'),
   array('id' => '466','district_id' => '62','name' => 'Mymensingh Sadar','bn_name' => 'ময়মনসিংহ সদর','url' => 'mymensinghsadar.mymensingh.gov.bd','bbs_code' => 'BD45610052','lat' => '24.846137','lon' => '90.264154'),
-  array('id' => '467','district_id' => '62','name' => 'Dhobaura','bn_name' => 'ধোবাউড়া','url' => 'dhobaura.mymensingh.gov.bd','bbs_code' => 'BD45610016','lat' => '25.101224','lon' => '90.52558'),
+  array('id' => '467','district_id' => '62','name' => 'Dhobaura','bn_name' => 'ধোবাউড়া','url' => 'dhobaura.mymensingh.gov.bd','bbs_code' => 'BD45610016','lat' => '25.101224','lon' => '90.52558'),
   array('id' => '468','district_id' => '62','name' => 'Fulpur','bn_name' => 'ফুলপুর','url' => 'phulpur.mymensingh.gov.bd','bbs_code' => 'BD45610081','lat' => '24.952939','lon' => '90.352944'),
   array('id' => '469','district_id' => '62','name' => 'Haluaghat','bn_name' => 'হালুয়াঘাট','url' => 'haluaghat.mymensingh.gov.bd','bbs_code' => 'BD45610024','lat' => '25.084136','lon' => '90.352083'),
   array('id' => '470','district_id' => '62','name' => 'Gouripur','bn_name' => 'গৌরীপুর','url' => 'gouripur.mymensingh.gov.bd','bbs_code' => 'BD45610023','lat' => '24.756539','lon' => '90.586149'),

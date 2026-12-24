@@ -29523,7 +29523,7 @@
             <column name="id">2951</column>
             <column name="upazilla_id">328</column>
             <column name="name">Brahammandi</column>
-            <column name="bn_name">ব্রা‏হ্মন্দী</column>
+            <column name="bn_name">ব্রাহ্মন্দী</column>
             <column name="url">brahammandiup.narayanganj.gov.bd</column>
             <column name="bbs_code">BD30670229</column>
             <column name="lat">23.773116</column>
@@ -35903,7 +35903,7 @@
             <column name="id">3589</column>
             <column name="upazilla_id">392</column>
             <column name="name">Ghoshpur</column>
-            <column name="bn_name">ঘোষপুর</column>
+            <column name="bn_name">ঘোষপুর</column>
             <column name="url">ghoshpurup.faridpur.gov.bd</column>
             <column name="bbs_code">BD30291835</column>
             <column name="lat">23.458881</column>
@@ -42043,7 +42043,7 @@
             <column name="id">4203</column>
             <column name="upazilla_id">458</column>
             <column name="name">Puraga</column>
-            <column name="bn_name">পোড়াগাও</column>
+            <column name="bn_name">পোড়াগাও</column>
             <column name="url">puragauup.sherpur.gov.bd</column>
             <column name="bbs_code">BD45897075</column>
             <column name="lat">25.198253</column>
@@ -42203,7 +42203,7 @@
             <column name="id">4219</column>
             <column name="upazilla_id">459</column>
             <column name="name">Gosaipur</column>
-            <column name="bn_name">গোশাইপুর</column>
+            <column name="bn_name">গোশাইপুর</column>
             <column name="url">gosaipurup.sherpur.gov.bd</column>
             <column name="bbs_code">BD45899039</column>
             <column name="lat">25.140652</column>
@@ -42553,7 +42553,7 @@
             <column name="id">4254</column>
             <column name="upazilla_id">463</column>
             <column name="name">Dhanikhola</column>
-            <column name="bn_name">ধানীখোলা</column>
+            <column name="bn_name">ধানীখোলা</column>
             <column name="url">dhanikholaup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45619428</column>
             <column name="lat">24.636822</column>
@@ -42693,7 +42693,7 @@
             <column name="id">4268</column>
             <column name="upazilla_id">464</column>
             <column name="name">Varadoba</column>
-            <column name="bn_name">ভরাডোবা</column>
+            <column name="bn_name">ভরাডোবা</column>
             <column name="url">varadobaup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45611317</column>
             <column name="lat">24.438336</column>
@@ -42833,7 +42833,7 @@
             <column name="id">4282</column>
             <column name="upazilla_id">465</column>
             <column name="name">Mankon</column>
-            <column name="bn_name">মানকোন</column>
+            <column name="bn_name">মানকোন</column>
             <column name="url">mankonup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45616577</column>
             <column name="lat">24.763896</column>
@@ -42843,7 +42843,7 @@
             <column name="id">4283</column>
             <column name="upazilla_id">465</column>
             <column name="name">Ghoga</column>
-            <column name="bn_name">ঘোগা</column>
+            <column name="bn_name">ঘোগা</column>
             <column name="url">ghogaup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45616543</column>
             <column name="lat">24.714714</column>
@@ -42893,7 +42893,7 @@
             <column name="id">4288</column>
             <column name="upazilla_id">466</column>
             <column name="name">Bororchar</column>
-            <column name="bn_name">বোররচর</column>
+            <column name="bn_name">বোররচর</column>
             <column name="url">bororcharup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45615231</column>
             <column name="lat">24.866882</column>
@@ -43033,7 +43033,7 @@
             <column name="id">4302</column>
             <column name="upazilla_id">467</column>
             <column name="name">Dhobaura</column>
-            <column name="bn_name">ধোবাউড়া</column>
+            <column name="bn_name">ধোবাউড়া</column>
             <column name="url">dhobauraup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45611636</column>
             <column name="lat">25.098541</column>
@@ -43043,7 +43043,7 @@
             <column name="id">4303</column>
             <column name="upazilla_id">467</column>
             <column name="name">Porakandulia</column>
-            <column name="bn_name">পোড়াকান্দুলিয়া</column>
+            <column name="bn_name">পোড়াকান্দুলিয়া</column>
             <column name="url">porakanduliaup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45611673</column>
             <column name="lat">25.063888</column>
@@ -43053,7 +43053,7 @@
             <column name="id">4304</column>
             <column name="upazilla_id">467</column>
             <column name="name">Goatala</column>
-            <column name="bn_name">গোয়াতলা</column>
+            <column name="bn_name">গোয়াতলা</column>
             <column name="url">goatalaup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45611647</column>
             <column name="lat">25.040137</column>
@@ -43063,7 +43063,7 @@
             <column name="id">4305</column>
             <column name="upazilla_id">467</column>
             <column name="name">Ghoshgaon</column>
-            <column name="bn_name">ঘোষগাঁও</column>
+            <column name="bn_name">ঘোষগাঁও</column>
             <column name="url">ghoshgaonup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45611652</column>
             <column name="lat">25.145573</column>
@@ -43333,7 +43333,7 @@
             <column name="id">4332</column>
             <column name="upazilla_id">469</column>
             <column name="name">Bildora</column>
-            <column name="bn_name">বিলডোরা</column>
+            <column name="bn_name">বিলডোরা</column>
             <column name="url">bildoraup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45612421</column>
             <column name="lat">25.03963</column>
@@ -43443,7 +43443,7 @@
             <column name="id">4343</column>
             <column name="upazilla_id">470</column>
             <column name="name">Gouripur</column>
-            <column name="bn_name">গৌরীপুর</column>
+            <column name="bn_name">গৌরীপুর</column>
             <column name="url">gouripurup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45612331</column>
             <column name="lat">24.770683</column>
@@ -43463,7 +43463,7 @@
             <column name="id">4345</column>
             <column name="upazilla_id">470</column>
             <column name="name">Ramgopalpur</column>
-            <column name="bn_name">রামগোপালপুর</column>
+            <column name="bn_name">রামগোপালপুর</column>
             <column name="url">ramgopalpurup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45612372</column>
             <column name="lat">24.713925</column>
@@ -43473,7 +43473,7 @@
             <column name="id">4346</column>
             <column name="upazilla_id">470</column>
             <column name="name">Douhakhola</column>
-            <column name="bn_name">ডৌহাখলা</column>
+            <column name="bn_name">ডৌহাখলা</column>
             <column name="url">douhakholaup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45612327</column>
             <column name="lat">24.725285</column>
@@ -43673,7 +43673,7 @@
             <column name="id">4366</column>
             <column name="upazilla_id">472</column>
             <column name="name">Sohagi</column>
-            <column name="bn_name">সোহাগী</column>
+            <column name="bn_name">সোহাগী</column>
             <column name="url">sohagiup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45613185</column>
             <column name="lat">24.696758</column>
@@ -43813,7 +43813,7 @@
             <column name="id">4380</column>
             <column name="upazilla_id">473</column>
             <column name="name">Muajjempur</column>
-            <column name="bn_name">মোয়াজ্জেমপুর</column>
+            <column name="bn_name">মোয়াজ্জেমপুর</column>
             <column name="url">muajjempurup.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45617255</column>
             <column name="lat">24.566025</column>

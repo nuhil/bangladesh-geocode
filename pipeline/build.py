@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import collections
 import json
+import re
 import sys
 
 from common import (LEGACY_DIR, MANUAL_DIR, REPO_DIR, REPORTS_DIR, SOURCES_DIR, STATE_DIR,
@@ -438,6 +439,16 @@ def apply_overrides(tables, rep):
     rep.add(f"- manual overrides applied: {n}")
 
 
+def normalise_bn_names(tables):
+    """Fix hand-typed Bangla names that look right but do not match a search."""
+    for rows in tables.values():
+        for r in rows:
+            if r.get("bn_name"):
+                r["bn_name"] = (r["bn_name"].replace("\u09c7\u09be", "\u09cb")
+                                .replace("\u09c7\u09d7", "\u09cc")
+                                .replace("\u200f", ""))  # invisible right-to-left mark
+
+
 def validate(tables) -> list:
     errors = []
     ids = {t: {r["id"] for r in rows} for t, rows in tables.items()}
@@ -453,6 +464,8 @@ def validate(tables) -> list:
                 for r in rows:
                     if r.get(col) is None:
                         errors.append(f"{t}.{r['id']}: {col} is null")
+    errors += [f"{t}.{r['id']}: bn_name has a split vowel sign" for t, rows in tables.items()
+               for r in rows if re.search("\u09c7[\u09be\u09d7]", r.get("bn_name") or "")]
     return errors
 
 
@@ -607,6 +620,7 @@ def main() -> int:
                                           tables["city_corporations"])
     apply_manual_additions(tables, reg, rep)
     apply_overrides(tables, rep)
+    normalise_bn_names(tables)
     for t in tables:
         tables[t].sort(key=lambda r: int(r["id"]))
 
