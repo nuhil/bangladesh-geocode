@@ -440,12 +440,13 @@ def apply_overrides(tables, rep):
 
 
 def normalise_bn_names(tables):
-    """Some hand-collected names type ো and ৌ as two signs, so searches miss them."""
+    """Fix hand-typed Bangla names that look right but do not match a search."""
     for rows in tables.values():
         for r in rows:
             if r.get("bn_name"):
                 r["bn_name"] = (r["bn_name"].replace("\u09c7\u09be", "\u09cb")
-                                .replace("\u09c7\u09d7", "\u09cc"))
+                                .replace("\u09c7\u09d7", "\u09cc")
+                                .replace("\u200f", ""))  # invisible right-to-left mark
 
 
 def validate(tables) -> list:
