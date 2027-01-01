@@ -113,8 +113,12 @@ class IdRegistry:
 
 def load_legacy(table):
     # some hand-collected values carry stray spaces or tabs
-    return [dict(zip(LEGACY_COLS[table], map(str.strip, r)))
+    rows = [dict(zip(LEGACY_COLS[table], map(str.strip, r)))
             for r in read_csv(LEGACY_DIR / f"{table}.csv", header=False)]
+    for r in rows:
+        if r["url"] == "null":  # a missing website typed as the text "null"
+            r["url"] = ""
+    return rows
 
 
 def src(name):
@@ -459,6 +463,7 @@ def validate(tables) -> list:
             errors.append(f"{t}: duplicate ids")
         errors += [f"{t}.{r['id']}: {col} has leading or trailing whitespace"
                    for r in rows for col, v in r.items() if isinstance(v, str) and v != v.strip()]
+        errors += [f"{t}.{r['id']}: url is the text 'null'" for r in rows if r.get("url") == "null"]
         for col, ref, _ in FOREIGN_KEYS.get(t, []):
             for r in rows:
                 if r.get(col) not in (None, "") and r[col] not in ids[ref]:

@@ -4934,7 +4934,7 @@
             <column name="district_id">9</column>
             <column name="name">Eidgaon</column>
             <column name="bn_name">ঈদগাঁও</column>
-            <column name="url">null</column>
+            <column name="url"></column>
             <column name="bbs_code">BD20220032</column>
             <column name="lat">21.555821</column>
             <column name="lon">92.059158</column>
@@ -4944,7 +4944,7 @@
             <column name="district_id">39</column>
             <column name="name">Madhyanagar</column>
             <column name="bn_name">মধ্যনগর</column>
-            <column name="url">null</column>
+            <column name="url"></column>
             <column name="bbs_code">BD60900063</column>
             <column name="lat">25.090202</column>
             <column name="lon">91.013266</column>
@@ -4954,7 +4954,7 @@
             <column name="district_id">50</column>
             <column name="name">Dasar</column>
             <column name="bn_name">ডাসার</column>
-            <column name="url">null</column>
+            <column name="url"></column>
             <column name="bbs_code">BD30540018</column>
             <column name="lat">23.092038</column>
             <column name="lon">90.160684</column>
