@@ -18,8 +18,8 @@
     "page": "https://download.geonames.org/export/zip/",
     "url": "https://download.geonames.org/export/zip/BD.zip",
     "license": "Creative Commons Attribution 4.0",
-    "sha256": "2dbfcb7d775d8cef74432ca86eea8712eed08f64f4e733dafeae8be8201a4639",
+    "sha256": "8868a74ff47fc949596c5324379543fd853ffaf16a64fd5dfa7dc6d5b84b943f",
     "geometry_linked": true,
-    "retrieved_at": "2026-12-01T20:15:53+00:00"
+    "retrieved_at": "2027-01-01T10:32:44+00:00"
   }
 }
