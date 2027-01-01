@@ -113,7 +113,7 @@
             <column name="id">10</column>
             <column name="division_id">1</column>
             <column name="name">Khagrachhari</column>
-            <column name="bn_name">খাগড়াছড়ি</column>
+            <column name="bn_name">খাগড়াছড়ি</column>
             <column name="lat">23.119285</column>
             <column name="lon">91.984663</column>
             <column name="url">www.khagrachhari.gov.bd</column>
@@ -153,7 +153,7 @@
             <column name="id">14</column>
             <column name="division_id">2</column>
             <column name="name">Bogura</column>
-            <column name="bn_name">বগুড়া</column>
+            <column name="bn_name">বগুড়া</column>
             <column name="lat">24.8465228</column>
             <column name="lon">89.377755</column>
             <column name="url">www.bogra.gov.bd</column>
@@ -183,7 +183,7 @@
             <column name="id">17</column>
             <column name="division_id">2</column>
             <column name="name">Joypurhat</column>
-            <column name="bn_name">জয়পুরহাট</column>
+            <column name="bn_name">জয়পুরহাট</column>
             <column name="lat">25.09636876</column>
             <column name="lon">89.04004280</column>
             <column name="url">www.joypurhat.gov.bd</column>
@@ -253,7 +253,7 @@
             <column name="id">24</column>
             <column name="division_id">3</column>
             <column name="name">Chuadanga</column>
-            <column name="bn_name">চুয়াডাঙ্গা</column>
+            <column name="bn_name">চুয়াডাঙ্গা</column>
             <column name="lat">23.6401961</column>
             <column name="lon">88.841841</column>
             <column name="url">www.chuadanga.gov.bd</column>
@@ -263,7 +263,7 @@
             <column name="id">25</column>
             <column name="division_id">3</column>
             <column name="name">Kushtia</column>
-            <column name="bn_name">কুষ্টিয়া</column>
+            <column name="bn_name">কুষ্টিয়া</column>
             <column name="lat">23.901258</column>
             <column name="lon">89.120482</column>
             <column name="url">www.kushtia.gov.bd</column>
@@ -323,7 +323,7 @@
             <column name="id">31</column>
             <column name="division_id">4</column>
             <column name="name">Patuakhali</column>
-            <column name="bn_name">পটুয়াখালী</column>
+            <column name="bn_name">পটুয়াখালী</column>
             <column name="lat">22.3596316</column>
             <column name="lon">90.3298712</column>
             <column name="url">www.patuakhali.gov.bd</column>
@@ -443,7 +443,7 @@
             <column name="id">43</column>
             <column name="division_id">6</column>
             <column name="name">Narayanganj</column>
-            <column name="bn_name">নারায়ণগঞ্জ</column>
+            <column name="bn_name">নারায়ণগঞ্জ</column>
             <column name="lat">23.63366</column>
             <column name="lon">90.496482</column>
             <column name="url">www.narayanganj.gov.bd</column>
@@ -503,7 +503,7 @@
             <column name="id">49</column>
             <column name="division_id">6</column>
             <column name="name">Rajbari</column>
-            <column name="bn_name">রাজবাড়ী</column>
+            <column name="bn_name">রাজবাড়ী</column>
             <column name="lat">23.7574305</column>
             <column name="lon">89.6444665</column>
             <column name="url">www.rajbari.gov.bd</column>
@@ -613,7 +613,7 @@
             <column name="id">60</column>
             <column name="division_id">7</column>
             <column name="name">Kurigram</column>
-            <column name="bn_name">কুড়িগ্রাম</column>
+            <column name="bn_name">কুড়িগ্রাম</column>
             <column name="lat">25.805445</column>
             <column name="lon">89.636174</column>
             <column name="url">www.kurigram.gov.bd</column>
@@ -633,7 +633,7 @@
             <column name="id">62</column>
             <column name="division_id">8</column>
             <column name="name">Mymensingh</column>
-            <column name="bn_name">ময়মনসিংহ</column>
+            <column name="bn_name">ময়মনসিংহ</column>
             <column name="lat">24.7465670</column>
             <column name="lon">90.4072093</column>
             <column name="url">www.mymensingh.gov.bd</column>

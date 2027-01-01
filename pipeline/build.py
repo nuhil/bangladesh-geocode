@@ -25,6 +25,7 @@ import collections
 import json
 import re
 import sys
+import unicodedata
 
 from common import (LEGACY_DIR, MANUAL_DIR, REPO_DIR, REPORTS_DIR, SOURCES_DIR, STATE_DIR,
                     assign, fmt_coord, match_name, read_csv, similarity, write_csv)
@@ -449,6 +450,8 @@ def normalise_bn_names(tables):
                 r["bn_name"] = (r["bn_name"].replace("\u09c7\u09be", "\u09cb")
                                 .replace("\u09c7\u09d7", "\u09cc")
                                 .replace("\u200f", ""))  # invisible right-to-left mark
+                # U+09DC, U+09DD and U+09DF become base letter + nukta (U+09BC)
+                r["bn_name"] = unicodedata.normalize("NFC", r["bn_name"])
 
 
 def validate(tables) -> list:
@@ -470,6 +473,9 @@ def validate(tables) -> list:
                         errors.append(f"{t}.{r['id']}: {col} is null")
     errors += [f"{t}.{r['id']}: bn_name has a split vowel sign" for t, rows in tables.items()
                for r in rows if re.search("\u09c7[\u09be\u09d7]", r.get("bn_name") or "")]
+    errors += [f"{t}.{r['id']}: bn_name has a precomposed U+09DC, U+09DD or U+09DF"
+               for t, rows in tables.items() for r in rows
+               if re.search("[\u09dc\u09dd\u09df]", r.get("bn_name") or "")]
     return errors
 
 

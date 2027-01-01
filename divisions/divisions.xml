@@ -84,7 +84,7 @@
         <table name="divisions">
             <column name="id">8</column>
             <column name="name">Mymensingh</column>
-            <column name="bn_name">ময়মনসিংহ</column>
+            <column name="bn_name">ময়মনসিংহ</column>
             <column name="url">www.mymensinghdiv.gov.bd</column>
             <column name="bbs_code">BD45</column>
             <column name="lat">24.84783</column>
