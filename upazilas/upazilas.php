@@ -496,9 +496,9 @@ $upazilas = array(
   array('id' => '489','district_id' => '64','name' => 'Mohanganj','bn_name' => 'মোহনগঞ্জ','url' => 'mohongonj.netrokona.gov.bd','bbs_code' => 'BD45720063','lat' => '24.827911','lon' => '91.023361'),
   array('id' => '490','district_id' => '64','name' => 'Purbadhala','bn_name' => 'পূর্বধলা','url' => 'purbadhala.netrokona.gov.bd','bbs_code' => 'BD45720083','lat' => '24.93402','lon' => '90.602942'),
   array('id' => '491','district_id' => '64','name' => 'Netrakona Sadar','bn_name' => 'নেত্রকোণা সদর','url' => 'netrokonasadar.netrokona.gov.bd','bbs_code' => 'BD45720074','lat' => '24.887187','lon' => '90.738112'),
-  array('id' => '492','district_id' => '9','name' => 'Eidgaon','bn_name' => 'ঈদগাঁও','url' => 'null','bbs_code' => 'BD20220032','lat' => '21.555821','lon' => '92.059158'),
-  array('id' => '493','district_id' => '39','name' => 'Madhyanagar','bn_name' => 'মধ্যনগর','url' => 'null','bbs_code' => 'BD60900063','lat' => '25.090202','lon' => '91.013266'),
-  array('id' => '494','district_id' => '50','name' => 'Dasar','bn_name' => 'ডাসার','url' => 'null','bbs_code' => 'BD30540018','lat' => '23.092038','lon' => '90.160684'),
+  array('id' => '492','district_id' => '9','name' => 'Eidgaon','bn_name' => 'ঈদগাঁও','url' => '','bbs_code' => 'BD20220032','lat' => '21.555821','lon' => '92.059158'),
+  array('id' => '493','district_id' => '39','name' => 'Madhyanagar','bn_name' => 'মধ্যনগর','url' => '','bbs_code' => 'BD60900063','lat' => '25.090202','lon' => '91.013266'),
+  array('id' => '494','district_id' => '50','name' => 'Dasar','bn_name' => 'ডাসার','url' => '','bbs_code' => 'BD30540018','lat' => '23.092038','lon' => '90.160684'),
   array('id' => '495','district_id' => '38','name' => 'Shayestaganj','bn_name' => 'শায়েস্তাগঞ্জ','url' => '','bbs_code' => 'BD60360087','lat' => '24.274977','lon' => '91.406819'),
   array('id' => '496','district_id' => '58','name' => 'Ruhia','bn_name' => 'রূহিয়া','url' => '','bbs_code' => NULL,'lat' => '26.167461','lon' => '88.39462'),
   array('id' => '497','district_id' => '58','name' => 'Bhulli','bn_name' => 'ভূল্লী','url' => '','bbs_code' => NULL,'lat' => '26.1385','lon' => '88.487216')
