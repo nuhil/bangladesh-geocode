@@ -193,7 +193,7 @@
             <column name="id">18</column>
             <column name="district_id">2</column>
             <column name="name">Chhagalnaiya</column>
-            <column name="bn_name">ছাগলনাইয়া</column>
+            <column name="bn_name">ছাগলনাইয়া</column>
             <column name="url">chhagalnaiya.feni.gov.bd</column>
             <column name="bbs_code">BD20300014</column>
             <column name="lat">23.020169</column>
@@ -253,7 +253,7 @@
             <column name="id">24</column>
             <column name="district_id">3</column>
             <column name="name">Brahmanbaria Sadar</column>
-            <column name="bn_name">ব্রাহ্মণবাড়িয়া সদর</column>
+            <column name="bn_name">ব্রাহ্মণবাড়িয়া সদর</column>
             <column name="url">sadar.brahmanbaria.gov.bd</column>
             <column name="bbs_code">BD20120013</column>
             <column name="lat">23.949931</column>
@@ -303,7 +303,7 @@
             <column name="id">29</column>
             <column name="district_id">3</column>
             <column name="name">Akhaura</column>
-            <column name="bn_name">আখাউড়া</column>
+            <column name="bn_name">আখাউড়া</column>
             <column name="url">akhaura.brahmanbaria.gov.bd</column>
             <column name="bbs_code">BD20120002</column>
             <column name="lat">23.840669</column>
@@ -333,7 +333,7 @@
             <column name="id">32</column>
             <column name="district_id">3</column>
             <column name="name">Bijoynagar</column>
-            <column name="bn_name">বিজয়নগর</column>
+            <column name="bn_name">বিজয়নগর</column>
             <column name="url">bijoynagar.brahmanbaria.gov.bd</column>
             <column name="bbs_code">BD20120007</column>
             <column name="lat">23.99153</column>
@@ -373,7 +373,7 @@
             <column name="id">36</column>
             <column name="district_id">4</column>
             <column name="name">Baghaichhari</column>
-            <column name="bn_name">বাঘাইছড়ি</column>
+            <column name="bn_name">বাঘাইছড়ি</column>
             <column name="url">baghaichari.rangamati.gov.bd</column>
             <column name="bbs_code">BD20840007</column>
             <column name="lat">23.382807</column>
@@ -413,7 +413,7 @@
             <column name="id">40</column>
             <column name="district_id">4</column>
             <column name="name">Belaichhari</column>
-            <column name="bn_name">বিলাইছড়ি</column>
+            <column name="bn_name">বিলাইছড়ি</column>
             <column name="url">belaichari.rangamati.gov.bd</column>
             <column name="bbs_code">BD20840029</column>
             <column name="lat">22.257413</column>
@@ -423,7 +423,7 @@
             <column name="id">41</column>
             <column name="district_id">4</column>
             <column name="name">Jurachhari</column>
-            <column name="bn_name">জুরাছড়ি</column>
+            <column name="bn_name">জুরাছড়ি</column>
             <column name="url">juraichari.rangamati.gov.bd</column>
             <column name="bbs_code">BD20840047</column>
             <column name="lat">22.559309</column>
@@ -433,7 +433,7 @@
             <column name="id">42</column>
             <column name="district_id">4</column>
             <column name="name">Naniarchar</column>
-            <column name="bn_name">নানিয়ারচর</column>
+            <column name="bn_name">নানিয়ারচর</column>
             <column name="url">naniarchar.rangamati.gov.bd</column>
             <column name="bbs_code">BD20840075</column>
             <column name="lat">22.833655</column>
@@ -633,7 +633,7 @@
             <column name="id">62</column>
             <column name="district_id">7</column>
             <column name="name">Raipur</column>
-            <column name="bn_name">রায়পুর</column>
+            <column name="bn_name">রায়পুর</column>
             <column name="url">raipur.lakshmipur.gov.bd</column>
             <column name="bbs_code">BD20510058</column>
             <column name="lat">23.004694</column>
@@ -663,7 +663,7 @@
             <column name="id">65</column>
             <column name="district_id">8</column>
             <column name="name">Rangunia</column>
-            <column name="bn_name">রাঙ্গুনিয়া</column>
+            <column name="bn_name">রাঙ্গুনিয়া</column>
             <column name="url">rangunia.chittagong.gov.bd</column>
             <column name="bbs_code">BD20150070</column>
             <column name="lat">22.466178</column>
@@ -693,7 +693,7 @@
             <column name="id">68</column>
             <column name="district_id">8</column>
             <column name="name">Patiya</column>
-            <column name="bn_name">পটিয়া</column>
+            <column name="bn_name">পটিয়া</column>
             <column name="url">patiya.chittagong.gov.bd</column>
             <column name="bbs_code">BD20150061</column>
             <column name="lat">22.293142</column>
@@ -723,7 +723,7 @@
             <column name="id">71</column>
             <column name="district_id">8</column>
             <column name="name">Boalkhali</column>
-            <column name="bn_name">বোয়ালখালী</column>
+            <column name="bn_name">বোয়ালখালী</column>
             <column name="url">boalkhali.chittagong.gov.bd</column>
             <column name="bbs_code">BD20150012</column>
             <column name="lat">22.377295</column>
@@ -753,7 +753,7 @@
             <column name="id">74</column>
             <column name="district_id">8</column>
             <column name="name">Satkania</column>
-            <column name="bn_name">সাতকানিয়া</column>
+            <column name="bn_name">সাতকানিয়া</column>
             <column name="url">satkania.chittagong.gov.bd</column>
             <column name="bbs_code">BD20150082</column>
             <column name="lat">22.105926</column>
@@ -763,7 +763,7 @@
             <column name="id">75</column>
             <column name="district_id">8</column>
             <column name="name">Lohagara</column>
-            <column name="bn_name">লোহাগাড়া</column>
+            <column name="bn_name">লোহাগাড়া</column>
             <column name="url">lohagara.chittagong.gov.bd</column>
             <column name="bbs_code">BD20150047</column>
             <column name="lat">21.986074</column>
@@ -783,7 +783,7 @@
             <column name="id">77</column>
             <column name="district_id">8</column>
             <column name="name">Fatikchhari</column>
-            <column name="bn_name">ফটিকছড়ি</column>
+            <column name="bn_name">ফটিকছড়ি</column>
             <column name="url">fatikchhari.chittagong.gov.bd</column>
             <column name="bbs_code">BD20150033</column>
             <column name="lat">22.755458</column>
@@ -823,7 +823,7 @@
             <column name="id">81</column>
             <column name="district_id">9</column>
             <column name="name">Chakaria</column>
-            <column name="bn_name">চকরিয়া</column>
+            <column name="bn_name">চকরিয়া</column>
             <column name="url">chakaria.coxsbazar.gov.bd</column>
             <column name="bbs_code">BD20220016</column>
             <column name="lat">21.741109</column>
@@ -833,7 +833,7 @@
             <column name="id">82</column>
             <column name="district_id">9</column>
             <column name="name">Kutubdia</column>
-            <column name="bn_name">কুতুবদিয়া</column>
+            <column name="bn_name">কুতুবদিয়া</column>
             <column name="url">kutubdia.coxsbazar.gov.bd</column>
             <column name="bbs_code">BD20220045</column>
             <column name="lat">21.838007</column>
@@ -843,7 +843,7 @@
             <column name="id">83</column>
             <column name="district_id">9</column>
             <column name="name">Ukhia</column>
-            <column name="bn_name">উখিয়া</column>
+            <column name="bn_name">উখিয়া</column>
             <column name="url">ukhiya.coxsbazar.gov.bd</column>
             <column name="bbs_code">BD20220094</column>
             <column name="lat">21.228063</column>
@@ -863,7 +863,7 @@
             <column name="id">85</column>
             <column name="district_id">9</column>
             <column name="name">Pekua</column>
-            <column name="bn_name">পেকুয়া</column>
+            <column name="bn_name">পেকুয়া</column>
             <column name="url">pekua.coxsbazar.gov.bd</column>
             <column name="bbs_code">BD20220056</column>
             <column name="lat">21.815939</column>
@@ -1003,7 +1003,7 @@
             <column name="id">99</column>
             <column name="district_id">11</column>
             <column name="name">Naikkhongchhari</column>
-            <column name="bn_name">নাইক্ষ্যংছড়ি</column>
+            <column name="bn_name">নাইক্ষ্যংছড়ি</column>
             <column name="url">naikhongchhari.bandarban.gov.bd</column>
             <column name="bbs_code">BD20030073</column>
             <column name="lat">21.471396</column>
@@ -1013,7 +1013,7 @@
             <column name="id">100</column>
             <column name="district_id">11</column>
             <column name="name">Rowangchhari</column>
-            <column name="bn_name">রোয়াংছড়ি</column>
+            <column name="bn_name">রোয়াংছড়ি</column>
             <column name="url">rowangchhari.bandarban.gov.bd</column>
             <column name="bbs_code">BD20030089</column>
             <column name="lat">22.199403</column>
@@ -1093,7 +1093,7 @@
             <column name="id">108</column>
             <column name="district_id">12</column>
             <column name="name">Rayganj</column>
-            <column name="bn_name">রায়গঞ্জ</column>
+            <column name="bn_name">রায়গঞ্জ</column>
             <column name="url">raigonj.sirajganj.gov.bd</column>
             <column name="bbs_code">BD50880061</column>
             <column name="lat">24.492211</column>
@@ -1123,7 +1123,7 @@
             <column name="id">111</column>
             <column name="district_id">12</column>
             <column name="name">Tarash</column>
-            <column name="bn_name">তাড়াশ</column>
+            <column name="bn_name">তাড়াশ</column>
             <column name="url">tarash.sirajganj.gov.bd</column>
             <column name="bbs_code">BD50880089</column>
             <column name="lat">24.445375</column>
@@ -1133,7 +1133,7 @@
             <column name="id">112</column>
             <column name="district_id">12</column>
             <column name="name">Ullapara</column>
-            <column name="bn_name">উল্লাপাড়া</column>
+            <column name="bn_name">উল্লাপাড়া</column>
             <column name="url">ullapara.sirajganj.gov.bd</column>
             <column name="bbs_code">BD50880094</column>
             <column name="lat">24.327849</column>
@@ -1163,7 +1163,7 @@
             <column name="id">115</column>
             <column name="district_id">13</column>
             <column name="name">Bhangura</column>
-            <column name="bn_name">ভাঙ্গুড়া</column>
+            <column name="bn_name">ভাঙ্গুড়া</column>
             <column name="url">bhangura.pabna.gov.bd</column>
             <column name="bbs_code">BD50760019</column>
             <column name="lat">24.238927</column>
@@ -1183,7 +1183,7 @@
             <column name="id">117</column>
             <column name="district_id">13</column>
             <column name="name">Bera</column>
-            <column name="bn_name">বেড়া</column>
+            <column name="bn_name">বেড়া</column>
             <column name="url">bera.pabna.gov.bd</column>
             <column name="bbs_code">BD50760016</column>
             <column name="lat">23.942519</column>
@@ -1193,7 +1193,7 @@
             <column name="id">118</column>
             <column name="district_id">13</column>
             <column name="name">Atgharia</column>
-            <column name="bn_name">আটঘরিয়া</column>
+            <column name="bn_name">আটঘরিয়া</column>
             <column name="url">atghoria.pabna.gov.bd</column>
             <column name="bbs_code">BD50760005</column>
             <column name="lat">24.107416</column>
@@ -1213,7 +1213,7 @@
             <column name="id">120</column>
             <column name="district_id">13</column>
             <column name="name">Santhia</column>
-            <column name="bn_name">সাঁথিয়া</column>
+            <column name="bn_name">সাঁথিয়া</column>
             <column name="url">santhia.pabna.gov.bd</column>
             <column name="bbs_code">BD50760072</column>
             <column name="lat">24.043428</column>
@@ -1243,7 +1243,7 @@
             <column name="id">123</column>
             <column name="district_id">14</column>
             <column name="name">Bogura Sadar</column>
-            <column name="bn_name">বগুড়া সদর</column>
+            <column name="bn_name">বগুড়া সদর</column>
             <column name="url">sadar.bogra.gov.bd</column>
             <column name="bbs_code">BD50100020</column>
             <column name="lat">24.895399</column>
@@ -1253,7 +1253,7 @@
             <column name="id">124</column>
             <column name="district_id">14</column>
             <column name="name">Sariakandi</column>
-            <column name="bn_name">সারিয়াকান্দি</column>
+            <column name="bn_name">সারিয়াকান্দি</column>
             <column name="url">shariakandi.bogra.gov.bd</column>
             <column name="bbs_code">BD50100081</column>
             <column name="lat">24.878908</column>
@@ -1273,7 +1273,7 @@
             <column name="id">126</column>
             <column name="district_id">14</column>
             <column name="name">Dupchachia</column>
-            <column name="bn_name">দুপচাচিঁয়া</column>
+            <column name="bn_name">দুপচাচিঁয়া</column>
             <column name="url">dupchanchia.bogra.gov.bd</column>
             <column name="bbs_code">BD50100033</column>
             <column name="lat">24.882366</column>
@@ -1553,7 +1553,7 @@
             <column name="id">154</column>
             <column name="district_id">17</column>
             <column name="name">Joypurhat Sadar</column>
-            <column name="bn_name">জয়পুরহাট সদর</column>
+            <column name="bn_name">জয়পুরহাট সদর</column>
             <column name="url">joypurhatsadar.joypurhat.gov.bd</column>
             <column name="bbs_code">BD50380047</column>
             <column name="lat">25.107655</column>
@@ -1653,7 +1653,7 @@
             <column name="id">164</column>
             <column name="district_id">19</column>
             <column name="name">Niamatpur</column>
-            <column name="bn_name">নিয়ামতপুর</column>
+            <column name="bn_name">নিয়ামতপুর</column>
             <column name="url">niamatpur.naogaon.gov.bd</column>
             <column name="bbs_code">BD50640069</column>
             <column name="lat">24.830455</column>
@@ -1733,7 +1733,7 @@
             <column name="id">172</column>
             <column name="district_id">20</column>
             <column name="name">Abhaynagar</column>
-            <column name="bn_name">অভয়নগর</column>
+            <column name="bn_name">অভয়নগর</column>
             <column name="url">abhaynagar.jessore.gov.bd</column>
             <column name="bbs_code">BD40410004</column>
             <column name="lat">23.017704</column>
@@ -1743,7 +1743,7 @@
             <column name="id">173</column>
             <column name="district_id">20</column>
             <column name="name">Bagharpara</column>
-            <column name="bn_name">বাঘারপাড়া</column>
+            <column name="bn_name">বাঘারপাড়া</column>
             <column name="url">bagherpara.jessore.gov.bd</column>
             <column name="bbs_code">BD40410009</column>
             <column name="lat">23.24253</column>
@@ -1823,7 +1823,7 @@
             <column name="id">181</column>
             <column name="district_id">21</column>
             <column name="name">Kalaroa</column>
-            <column name="bn_name">কলারোয়া</column>
+            <column name="bn_name">কলারোয়া</column>
             <column name="url">kalaroa.satkhira.gov.bd</column>
             <column name="bbs_code">BD40870043</column>
             <column name="lat">22.88034</column>
@@ -1903,7 +1903,7 @@
             <column name="id">189</column>
             <column name="district_id">23</column>
             <column name="name">Narail Sadar</column>
-            <column name="bn_name">নড়াইল সদর</column>
+            <column name="bn_name">নড়াইল সদর</column>
             <column name="url">narailsadar.narail.gov.bd</column>
             <column name="bbs_code">BD40650076</column>
             <column name="lat">23.154939</column>
@@ -1913,7 +1913,7 @@
             <column name="id">190</column>
             <column name="district_id">23</column>
             <column name="name">Lohagara</column>
-            <column name="bn_name">লোহাগড়া</column>
+            <column name="bn_name">লোহাগড়া</column>
             <column name="url">lohagara.narail.gov.bd</column>
             <column name="bbs_code">BD40650052</column>
             <column name="lat">23.204249</column>
@@ -1923,7 +1923,7 @@
             <column name="id">191</column>
             <column name="district_id">23</column>
             <column name="name">Kalia</column>
-            <column name="bn_name">কালিয়া</column>
+            <column name="bn_name">কালিয়া</column>
             <column name="url">kalia.narail.gov.bd</column>
             <column name="bbs_code">BD40650028</column>
             <column name="lat">23.029248</column>
@@ -1973,7 +1973,7 @@
             <column name="id">196</column>
             <column name="district_id">25</column>
             <column name="name">Kushtia Sadar</column>
-            <column name="bn_name">কুষ্টিয়া সদর</column>
+            <column name="bn_name">কুষ্টিয়া সদর</column>
             <column name="url">kushtiasadar.kushtia.gov.bd</column>
             <column name="bbs_code">BD40500079</column>
             <column name="lat">23.824477</column>
@@ -2093,7 +2093,7 @@
             <column name="id">208</column>
             <column name="district_id">27</column>
             <column name="name">Dighalia</column>
-            <column name="bn_name">দিঘলিয়া</column>
+            <column name="bn_name">দিঘলিয়া</column>
             <column name="url">digholia.khulna.gov.bd</column>
             <column name="bbs_code">BD40470040</column>
             <column name="lat">22.921514</column>
@@ -2123,7 +2123,7 @@
             <column name="id">211</column>
             <column name="district_id">27</column>
             <column name="name">Dumuria</column>
-            <column name="bn_name">ডুমুরিয়া</column>
+            <column name="bn_name">ডুমুরিয়া</column>
             <column name="url">dumuria.khulna.gov.bd</column>
             <column name="bbs_code">BD40470030</column>
             <column name="lat">22.805763</column>
@@ -2153,7 +2153,7 @@
             <column name="id">214</column>
             <column name="district_id">27</column>
             <column name="name">Koyra</column>
-            <column name="bn_name">কয়রা</column>
+            <column name="bn_name">কয়রা</column>
             <column name="url">koyra.khulna.gov.bd</column>
             <column name="bbs_code">BD40470053</column>
             <column name="lat">22.077883</column>
@@ -2213,7 +2213,7 @@
             <column name="id">220</column>
             <column name="district_id">28</column>
             <column name="name">Morelganj</column>
-            <column name="bn_name">মোড়েলগঞ্জ</column>
+            <column name="bn_name">মোড়েলগঞ্জ</column>
             <column name="url">morrelganj.bagerhat.gov.bd</column>
             <column name="bbs_code">BD40010060</column>
             <column name="lat">22.483321</column>
@@ -2223,7 +2223,7 @@
             <column name="id">221</column>
             <column name="district_id">28</column>
             <column name="name">Kachua</column>
-            <column name="bn_name">কচুয়া</column>
+            <column name="bn_name">কচুয়া</column>
             <column name="url">kachua.bagerhat.gov.bd</column>
             <column name="bbs_code">BD40010038</column>
             <column name="lat">22.652138</column>
@@ -2323,7 +2323,7 @@
             <column name="id">231</column>
             <column name="district_id">30</column>
             <column name="name">Kanthalia</column>
-            <column name="bn_name">কাঠালিয়া</column>
+            <column name="bn_name">কাঠালিয়া</column>
             <column name="url">kathalia.jhalakathi.gov.bd</column>
             <column name="bbs_code">BD10420043</column>
             <column name="lat">22.419413</column>
@@ -2363,7 +2363,7 @@
             <column name="id">235</column>
             <column name="district_id">31</column>
             <column name="name">Patuakhali Sadar</column>
-            <column name="bn_name">পটুয়াখালী সদর</column>
+            <column name="bn_name">পটুয়াখালী সদর</column>
             <column name="url">sadar.patuakhali.gov.bd</column>
             <column name="bbs_code">BD10780095</column>
             <column name="lat">22.334533</column>
@@ -2473,7 +2473,7 @@
             <column name="id">246</column>
             <column name="district_id">32</column>
             <column name="name">Bhandaria</column>
-            <column name="bn_name">ভান্ডারিয়া</column>
+            <column name="bn_name">ভান্ডারিয়া</column>
             <column name="url">bhandaria.pirojpur.gov.bd</column>
             <column name="bbs_code">BD10790014</column>
             <column name="lat">22.451824</column>
@@ -2483,7 +2483,7 @@
             <column name="id">247</column>
             <column name="district_id">32</column>
             <column name="name">Mathbaria</column>
-            <column name="bn_name">মঠবাড়ীয়া</column>
+            <column name="bn_name">মঠবাড়ীয়া</column>
             <column name="url">mathbaria.pirojpur.gov.bd</column>
             <column name="bbs_code">BD10790058</column>
             <column name="lat">22.282909</column>
@@ -2543,7 +2543,7 @@
             <column name="id">253</column>
             <column name="district_id">33</column>
             <column name="name">Banaripara</column>
-            <column name="bn_name">বানারীপাড়া</column>
+            <column name="bn_name">বানারীপাড়া</column>
             <column name="url">banaripara.barisal.gov.bd</column>
             <column name="bbs_code">BD10060010</column>
             <column name="lat">22.811187</column>
@@ -2563,7 +2563,7 @@
             <column name="id">255</column>
             <column name="district_id">33</column>
             <column name="name">Agailjhara</column>
-            <column name="bn_name">আগৈলঝাড়া</column>
+            <column name="bn_name">আগৈলঝাড়া</column>
             <column name="url">agailjhara.barisal.gov.bd</column>
             <column name="bbs_code">BD10060002</column>
             <column name="lat">22.967643</column>
@@ -2743,7 +2743,7 @@
             <column name="id">273</column>
             <column name="district_id">36</column>
             <column name="name">Beanibazar</column>
-            <column name="bn_name">বিয়ানীবাজার</column>
+            <column name="bn_name">বিয়ানীবাজার</column>
             <column name="url">beanibazar.sylhet.gov.bd</column>
             <column name="bbs_code">BD60910017</column>
             <column name="lat">24.849348</column>
@@ -2793,7 +2793,7 @@
             <column name="id">278</column>
             <column name="district_id">36</column>
             <column name="name">Gowainghat</column>
-            <column name="bn_name">গোয়াইনঘাট</column>
+            <column name="bn_name">গোয়াইনঘাট</column>
             <column name="url">gowainghat.sylhet.gov.bd</column>
             <column name="bbs_code">BD60910041</column>
             <column name="lat">25.081455</column>
@@ -2863,7 +2863,7 @@
             <column name="id">285</column>
             <column name="district_id">37</column>
             <column name="name">Baralekha</column>
-            <column name="bn_name">বড়লেখা</column>
+            <column name="bn_name">বড়লেখা</column>
             <column name="url">barlekha.moulvibazar.gov.bd</column>
             <column name="bbs_code">BD60580014</column>
             <column name="lat">24.708546</column>
@@ -2883,7 +2883,7 @@
             <column name="id">287</column>
             <column name="district_id">37</column>
             <column name="name">Kulaura</column>
-            <column name="bn_name">কুলাউড়া</column>
+            <column name="bn_name">কুলাউড়া</column>
             <column name="url">kulaura.moulvibazar.gov.bd</column>
             <column name="bbs_code">BD60580065</column>
             <column name="lat">24.489965</column>
@@ -2923,7 +2923,7 @@
             <column name="id">291</column>
             <column name="district_id">37</column>
             <column name="name">Juri</column>
-            <column name="bn_name">জুড়ী</column>
+            <column name="bn_name">জুড়ী</column>
             <column name="url">juri.moulvibazar.gov.bd</column>
             <column name="bbs_code">BD60580035</column>
             <column name="lat">24.553922</column>
@@ -2963,7 +2963,7 @@
             <column name="id">295</column>
             <column name="district_id">38</column>
             <column name="name">Baniachong</column>
-            <column name="bn_name">বানিয়াচং</column>
+            <column name="bn_name">বানিয়াচং</column>
             <column name="url">baniachong.habiganj.gov.bd</column>
             <column name="bbs_code">BD60360011</column>
             <column name="lat">24.49883</column>
@@ -3193,7 +3193,7 @@
             <column name="id">318</column>
             <column name="district_id">41</column>
             <column name="name">Kaliakair</column>
-            <column name="bn_name">কালিয়াকৈর</column>
+            <column name="bn_name">কালিয়াকৈর</column>
             <column name="url">kaliakair.gazipur.gov.bd</column>
             <column name="bbs_code">BD30330032</column>
             <column name="lat">24.102214</column>
@@ -3203,7 +3203,7 @@
             <column name="id">319</column>
             <column name="district_id">41</column>
             <column name="name">Kapasia</column>
-            <column name="bn_name">কাপাসিয়া</column>
+            <column name="bn_name">কাপাসিয়া</column>
             <column name="url">kapasia.gazipur.gov.bd</column>
             <column name="bbs_code">BD30330036</column>
             <column name="lat">24.147795</column>
@@ -3233,7 +3233,7 @@
             <column name="id">322</column>
             <column name="district_id">42</column>
             <column name="name">Shariatpur Sadar</column>
-            <column name="bn_name">শরিয়তপুর সদর</column>
+            <column name="bn_name">শরিয়তপুর সদর</column>
             <column name="url">sadar.shariatpur.gov.bd</column>
             <column name="bbs_code">BD30860069</column>
             <column name="lat">23.218842</column>
@@ -3243,7 +3243,7 @@
             <column name="id">323</column>
             <column name="district_id">42</column>
             <column name="name">Naria</column>
-            <column name="bn_name">নড়িয়া</column>
+            <column name="bn_name">নড়িয়া</column>
             <column name="url">naria.shariatpur.gov.bd</column>
             <column name="bbs_code">BD30860065</column>
             <column name="lat">23.305756</column>
@@ -3313,7 +3313,7 @@
             <column name="id">330</column>
             <column name="district_id">43</column>
             <column name="name">Narayanganj Sadar</column>
-            <column name="bn_name">নারায়নগঞ্জ সদর</column>
+            <column name="bn_name">নারায়নগঞ্জ সদর</column>
             <column name="url">narayanganjsadar.narayanganj.gov.bd</column>
             <column name="bbs_code">BD30670058</column>
             <column name="lat">23.612703</column>
@@ -3453,7 +3453,7 @@
             <column name="id">344</column>
             <column name="district_id">44</column>
             <column name="name">Dhanbari</column>
-            <column name="bn_name">ধনবাড়ী</column>
+            <column name="bn_name">ধনবাড়ী</column>
             <column name="url">dhanbari.tangail.gov.bd</column>
             <column name="bbs_code">BD30930025</column>
             <column name="lat">24.687534</column>
@@ -3473,7 +3473,7 @@
             <column name="id">346</column>
             <column name="district_id">45</column>
             <column name="name">Katiadi</column>
-            <column name="bn_name">কটিয়াদী</column>
+            <column name="bn_name">কটিয়াদী</column>
             <column name="url">katiadi.kishoreganj.gov.bd</column>
             <column name="bbs_code">BD30480045</column>
             <column name="lat">24.295219</column>
@@ -3493,7 +3493,7 @@
             <column name="id">348</column>
             <column name="district_id">45</column>
             <column name="name">Tarail</column>
-            <column name="bn_name">তাড়াইল</column>
+            <column name="bn_name">তাড়াইল</column>
             <column name="url">tarail.kishoreganj.gov.bd</column>
             <column name="bbs_code">BD30480092</column>
             <column name="lat">24.550871</column>
@@ -3513,7 +3513,7 @@
             <column name="id">350</column>
             <column name="district_id">45</column>
             <column name="name">Pakundia</column>
-            <column name="bn_name">পাকুন্দিয়া</column>
+            <column name="bn_name">পাকুন্দিয়া</column>
             <column name="url">pakundia.kishoreganj.gov.bd</column>
             <column name="bbs_code">BD30480079</column>
             <column name="lat">24.321489</column>
@@ -3523,7 +3523,7 @@
             <column name="id">351</column>
             <column name="district_id">45</column>
             <column name="name">Kuliarchar</column>
-            <column name="bn_name">কুলিয়ারচর</column>
+            <column name="bn_name">কুলিয়ারচর</column>
             <column name="url">kuliarchar.kishoreganj.gov.bd</column>
             <column name="bbs_code">BD30480054</column>
             <column name="lat">24.153111</column>
@@ -3603,7 +3603,7 @@
             <column name="id">359</column>
             <column name="district_id">46</column>
             <column name="name">Saturia</column>
-            <column name="bn_name">সাটুরিয়া</column>
+            <column name="bn_name">সাটুরিয়া</column>
             <column name="url">saturia.manikganj.gov.bd</column>
             <column name="bbs_code">BD30560070</column>
             <column name="lat">23.958479</column>
@@ -3633,7 +3633,7 @@
             <column name="id">362</column>
             <column name="district_id">46</column>
             <column name="name">Shibalay</column>
-            <column name="bn_name">শিবালয়</column>
+            <column name="bn_name">শিবালয়</column>
             <column name="url">shibaloy.manikganj.gov.bd</column>
             <column name="bbs_code">BD30560078</column>
             <column name="lat">23.838374</column>
@@ -3753,7 +3753,7 @@
             <column name="id">374</column>
             <column name="district_id">48</column>
             <column name="name">Gazaria</column>
-            <column name="bn_name">গজারিয়া</column>
+            <column name="bn_name">গজারিয়া</column>
             <column name="url">gajaria.munshiganj.gov.bd</column>
             <column name="bbs_code">BD30590024</column>
             <column name="lat">23.547226</column>
@@ -3763,7 +3763,7 @@
             <column name="id">375</column>
             <column name="district_id">48</column>
             <column name="name">Tongibari</column>
-            <column name="bn_name">টংগীবাড়ি</column>
+            <column name="bn_name">টংগীবাড়ি</column>
             <column name="url">tongibari.munshiganj.gov.bd</column>
             <column name="bbs_code">BD30590094</column>
             <column name="lat">23.474791</column>
@@ -3933,7 +3933,7 @@
             <column name="id">392</column>
             <column name="district_id">52</column>
             <column name="name">Boalmari</column>
-            <column name="bn_name">বোয়ালমারী</column>
+            <column name="bn_name">বোয়ালমারী</column>
             <column name="url">boalmari.faridpur.gov.bd</column>
             <column name="bbs_code">BD30290018</column>
             <column name="lat">23.398676</column>
@@ -4073,7 +4073,7 @@
             <column name="id">406</column>
             <column name="district_id">54</column>
             <column name="name">Ghoraghat</column>
-            <column name="bn_name">ঘোড়াঘাট</column>
+            <column name="bn_name">ঘোড়াঘাট</column>
             <column name="url">ghoraghat.dinajpur.gov.bd</column>
             <column name="bbs_code">BD55270043</column>
             <column name="lat">25.287333</column>
@@ -4123,7 +4123,7 @@
             <column name="id">411</column>
             <column name="district_id">54</column>
             <column name="name">Fulbari</column>
-            <column name="bn_name">ফুলবাড়ী</column>
+            <column name="bn_name">ফুলবাড়ী</column>
             <column name="url">fulbari.dinajpur.gov.bd</column>
             <column name="bbs_code">BD55270038</column>
             <column name="lat">25.471379</column>
@@ -4313,7 +4313,7 @@
             <column name="id">430</column>
             <column name="district_id">57</column>
             <column name="name">Palashbari</column>
-            <column name="bn_name">পলাশবাড়ী</column>
+            <column name="bn_name">পলাশবাড়ী</column>
             <column name="url">palashbari.gaibandha.gov.bd</column>
             <column name="bbs_code">BD55320067</column>
             <column name="lat">25.265065</column>
@@ -4353,7 +4353,7 @@
             <column name="id">434</column>
             <column name="district_id">57</column>
             <column name="name">Fulchhari</column>
-            <column name="bn_name">ফুলছড়ি</column>
+            <column name="bn_name">ফুলছড়ি</column>
             <column name="url">phulchari.gaibandha.gov.bd</column>
             <column name="bbs_code">BD55320021</column>
             <column name="lat">25.253785</column>
@@ -4523,7 +4523,7 @@
             <column name="id">451</column>
             <column name="district_id">60</column>
             <column name="name">Phulbari</column>
-            <column name="bn_name">ফুলবাড়ী</column>
+            <column name="bn_name">ফুলবাড়ী</column>
             <column name="url">phulbari.kurigram.gov.bd</column>
             <column name="bbs_code">BD55490018</column>
             <column name="lat">25.94769</column>
@@ -4633,7 +4633,7 @@
             <column name="id">462</column>
             <column name="district_id">62</column>
             <column name="name">Fulbaria</column>
-            <column name="bn_name">ফুলবাড়ীয়া</column>
+            <column name="bn_name">ফুলবাড়ীয়া</column>
             <column name="url">fulbaria.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45610020</column>
             <column name="lat">24.586845</column>
@@ -4673,7 +4673,7 @@
             <column name="id">466</column>
             <column name="district_id">62</column>
             <column name="name">Mymensingh Sadar</column>
-            <column name="bn_name">ময়মনসিংহ সদর</column>
+            <column name="bn_name">ময়মনসিংহ সদর</column>
             <column name="url">mymensinghsadar.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45610052</column>
             <column name="lat">24.846137</column>
@@ -4683,7 +4683,7 @@
             <column name="id">467</column>
             <column name="district_id">62</column>
             <column name="name">Dhobaura</column>
-            <column name="bn_name">ধোবাউড়া</column>
+            <column name="bn_name">ধোবাউড়া</column>
             <column name="url">dhobaura.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45610016</column>
             <column name="lat">25.101224</column>
@@ -4703,7 +4703,7 @@
             <column name="id">469</column>
             <column name="district_id">62</column>
             <column name="name">Haluaghat</column>
-            <column name="bn_name">হালুয়াঘাট</column>
+            <column name="bn_name">হালুয়াঘাট</column>
             <column name="url">haluaghat.mymensingh.gov.bd</column>
             <column name="bbs_code">BD45610024</column>
             <column name="lat">25.084136</column>
@@ -4853,7 +4853,7 @@
             <column name="id">484</column>
             <column name="district_id">64</column>
             <column name="name">Kendua</column>
-            <column name="bn_name">কেন্দুয়া</column>
+            <column name="bn_name">কেন্দুয়া</column>
             <column name="url">kendua.netrokona.gov.bd</column>
             <column name="bbs_code">BD45720047</column>
             <column name="lat">24.678043</column>
@@ -4863,7 +4863,7 @@
             <column name="id">485</column>
             <column name="district_id">64</column>
             <column name="name">Atpara</column>
-            <column name="bn_name">আটপাড়া</column>
+            <column name="bn_name">আটপাড়া</column>
             <column name="url">atpara.netrokona.gov.bd</column>
             <column name="bbs_code">BD45720004</column>
             <column name="lat">24.793959</column>
@@ -4883,7 +4883,7 @@
             <column name="id">487</column>
             <column name="district_id">64</column>
             <column name="name">Khaliajuri</column>
-            <column name="bn_name">খালিয়াজুরী</column>
+            <column name="bn_name">খালিয়াজুরী</column>
             <column name="url">khaliajuri.netrokona.gov.bd</column>
             <column name="bbs_code">BD45720038</column>
             <column name="lat">24.704978</column>
